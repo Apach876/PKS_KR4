@@ -1,0 +1,7 @@
+-keepattributes Signature, InnerClasses, EnclosingMethod, RuntimeVisibleAnnotations, AnnotationDefault
+-keep class ru.mirea.datacenter.android.model.** { *; }
+-keep interface ru.mirea.datacenter.android.net.DataCenterApi { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn retrofit2.**
+-keep,allowobfuscation,allowshrinking class retrofit2.Response

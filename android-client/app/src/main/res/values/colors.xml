@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#2F5BEA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ok">#1D7A46</color>
+    <color name="warn">#A86A00</color>
+    <color name="bad">#C0352B</color>
+    <color name="muted">#667085</color>
+    <color name="line">#D0D5DD</color>
+</resources>

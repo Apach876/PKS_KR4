@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/bulk_archive"
+        android:title="@string/bulk_archive"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/bulk_restore"
+        android:title="@string/bulk_restore"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/bulk_status"
+        android:title="@string/bulk_status"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/bulk_add_tag"
+        android:title="@string/bulk_add_tag"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/bulk_remove_tag"
+        android:title="@string/bulk_remove_tag"
+        app:showAsAction="never" />
+</menu>
